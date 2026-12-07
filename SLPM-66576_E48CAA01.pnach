@@ -1,0 +1,9 @@
+gametitle=Seiken Densetsu 4 NTSC-J SLPM-66576 E48CAA01
+
+[60 FPS]
+author=kaqhahk (ported from Gabominated)
+description=60 FPS in-game, 30 FPS during FMVs. Might need EE Overclock.
+patch=1,EE,201132D0,extended,28620001
+patch=1,EE,E001FFFF,extended,105D3990
+patch=1,EE,201132D0,extended,28620002
+

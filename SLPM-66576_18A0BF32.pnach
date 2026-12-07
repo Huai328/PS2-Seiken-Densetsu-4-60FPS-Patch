@@ -1,0 +1,8 @@
+gametitle=Seiken Densetsu 4 NTSC-J SLPM-66576
+
+[60 FPS]
+author=Gabominated (SLUS-21574), ported to SLPM-66576
+description=60 FPS in game, 30 FPS during movies. Might need EE Overclock.
+patch=1,EE,201132D0,extended,28620001
+patch=1,EE,E001FFFF,extended,105D3990
+patch=1,EE,201132D0,extended,28620002
