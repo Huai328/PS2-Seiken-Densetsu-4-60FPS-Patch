@@ -3,8 +3,8 @@
 本專案收錄 **PlayStation 2 (PS2)** 遊戲《聖劍傳說4》（聖剣伝説4 / Dawn of Mana）適用於 **PCSX2 模擬器** 的 60FPS 幀率解鎖補丁。
 日版與繁體／簡體漢化版補丁由 **kaqhahk (Huai328)** 透過逆向記憶體位址比對移植製作，並已同步提交至 **PCSX2 官方補丁庫 (PR #822)**。
 
-- **專案首頁**：`https://github.com`
-- **官方提交紀錄**：`https://github.com`
+- **專案首頁**：https://github.com/Huai328/PS2-Seiken-Densetsu-4-60FPS-Patch
+- **官方提交紀錄**：https://github.com/PCSX2/pcsx2_patches/pull/822
 
 ## ⚠️ 版權與授權聲明 (License & Terms)
 - **原作者 / 移植製作**：**kaqhahk (Huai328)**（日版與漢化版移植邏輯基於美版原作者 Gabominated 之記憶體架構）
