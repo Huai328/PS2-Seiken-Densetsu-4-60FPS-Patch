@@ -1,4 +1,4 @@
-# PS2《聖劍傳說4》(Seiken Densetsu 4 / Dawn of Mana) 全版本 60FPS ＋ 16:9 寬螢幕補丁
+# PS2《聖劍傳說4》(Seiken Densetsu 4 / Dawn of Mana) 全版本 60FPS ＋ 16:9 、 16:10 、 15:10 寬螢幕補丁
 
 本專案收錄 **PlayStation 2 (PS2)** 遊戲《聖劍傳說4》（聖剣伝説4 / Dawn of Mana）適用於 **PCSX2 模擬器** 的 60FPS 幀率解鎖補丁（已整合官方 16:9 寬螢幕補丁）。
 日版與繁體／簡體漢化版補丁由 **kaqhahk (Huai328)** 透過逆向記憶體位址比對移植製作，並已同步提交至 **PCSX2 官方補丁庫 (PR #822)**。
